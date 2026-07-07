@@ -10,3 +10,4 @@ modprobe clevo_wmi
 lsmod | grep clevo
 
 for i in /sys/class/hwmon/hwmon*/name; do echo "$i: $(cat $i)"; done
+find / -name "ayatana-appindicator3*.pc" 2>/dev/null
