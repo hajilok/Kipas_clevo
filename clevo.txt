@@ -1,0 +1,10 @@
+apt update
+apt install -y dkms git build-essential linux-headers-$(uname -r)
+git clone https://github.com/tuxedocomputers/tuxedo-drivers.git
+cd tuxedo-drivers
+make
+make install
+depmod -a
+modprobe clevo_acpi
+modprobe clevo_wmi
+lsmod | grep clevo
