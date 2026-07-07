@@ -8,3 +8,5 @@ depmod -a
 modprobe clevo_acpi
 modprobe clevo_wmi
 lsmod | grep clevo
+
+for i in /sys/class/hwmon/hwmon*/name; do echo "$i: $(cat $i)"; done
